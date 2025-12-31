@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="balamurugan" />
+    <meta name="discription" content="my first html project" />
+    <title>my tea shop</title>
+    <link rel="icon" href="logo.jpeg" type="image/jpeg" />
+  </head>
+  <body>
+    <header>
+      <h1>Welcome to my tea shop 🙏🏻</h1>
+      <nav>
+        <ul>
+          <li>
+            <a href="#about">about <abbr title="my tea shop">MTS</abbr></a>
+          </li>
+          <li><a href="#menu">our menu</a></li>
+          <li><a href="/html/hours.html">our open hours</a></li>
+          <li><a href="contact.html">to contact us </a></li>
+        </ul>
+      </nav>
+      <figure>
+        <img src="tea.jpeg" alt="our tea and snack" width="165" height="148" />
+        <figcaption>tea and snack</figcaption>
+      </figure>
+    </header>
+    <hr />
+    <main>
+      <article id="about">
+        <h2>about <abbr title="my tea shop">MTS</abbr></h2>
+        <p>
+          <abbr title="my tea shop">MTS</abbr> was found from
+          <strong>a love for tea ☕️</strong>and i hope our shop statisfy your
+          need of tea and snack
+        </p><hr>
+        <aside>
+          <h3>tea trivia</h3>
+          <details>
+            <summary>origin of tea</summary>
+            <p>
+              According to legend, tea was discovered in
+              <time datetime="2737 BC">2737</time> BC by Chinese Emperor Shen
+              Nung. A wild tea leaf supposedly blew into his pot of boiling
+              water, creating the first infusion.
+            </p>
+          </details>
+          <details>
+            <summary>tea plant</summary>
+            <p>
+              All "true" teas—black, green, white, oolong, and pu-erh—originate
+              from the same plant species: Camellia sinensis.
+            </p>
+          </details>
+        </aside>
+        <hr>
+      </article>
+      <article id="menu">
+        <table>
+          <caption>
+            our menu
+          </caption>
+          <thead>
+            <tr>
+              <th>items</th>
+              <th scope="col">size</th>
+              <th scope="col">price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row" rowspan="2">tea</th>
+              <td>small</td>
+              <td>&#8377; 15</td>
+            </tr>
+            <tr>
+              <td>regular</td>
+              <td>&#8377; 20</td>
+            </tr>
+            <tr>
+              <th scope="row" rowspan="2">special <br />tea</th>
+              <td>small</td>
+              <td>&#8377; 20</td>
+            </tr>
+            <tr>
+              <td>regular</td>
+              <td>&#8377; 30</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+                <th scope="row">samosa</th>
+                <td> one </td>
+                <td>&#8377; 10</td>
+            </tr>
+          </tfoot>
+        </table>
+        <br />  <hr />
+        <a href="#">back to home</a>
+      </article>
+    </main>
+    <footer>
+      <p>copyright &copy; my tea shop</p>
+    </footer>
+  </body>
+</html>

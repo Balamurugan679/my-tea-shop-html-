@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="author" content="balamurugan" />
+    <meta name="discription" content="my contact" />
+    <title>contact our MTS team</title>
+    <link rel="icon" href="logo.jpeg" type="image/jpeg" />
+    <link
+      rel="stylesheet"
+      href="/Users/balaji/Desktop/learn/html program/css/style.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>contact</h1>
+      <nav>
+        <ul>
+          <li><a href="/html/home.html">home</a></li>
+          <li>
+            <a href="/html/home.html#about">about <abbr title="my tea shop">MTS</abbr></a>
+          </li>
+          <li><a href="/html/home.html#menu">our menu</a></li>
+          <li><a href="/html/hours.html">our open hours</a></li>
+        </ul>
+      </nav>
+      <figure>
+        <img src="tea.jpeg" alt="our tea and snack" width="165" height="148" />
+        <figcaption>tea and snack</figcaption>
+      </figure>
+    </header>
+    <hr />
+    <main>
+      <h2>our contact form</h2>
+      <form action="https://httpbin.org/get" method="get">
+        <fieldset>
+          <legend>send us a message</legend>
+          <p>
+            <label for="name">Name:</label>
+            <input
+              type="text"
+              name="name"
+              id="name"
+              placeholder="jon doe"
+              required
+            />
+          </p>
+          <p>
+            <label for="email">email:</label>
+            <input
+              type="text"
+              name="email"
+              id="email"
+              placeholder="email@gmail.com"
+              required
+            />
+          </p>
+          <p><label for="message">your message</label><br>
+        <textarea name="message" id="message" placeholder="your message" required cols="30" rows="10"></textarea></p>
+      <button type="submit">submit</button>
+      <button type="reset">reset</button>  
+    </fieldset>
+      </form>
+    </main>
+    <hr>
+    <footer>
+        <A href="/html/home.html">back to home</A>
+      <p>copyright &copy; my tea shop</p>
+    </footer>
+  </body>
+</html>
